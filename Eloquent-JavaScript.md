@@ -26,3 +26,5 @@ I didn't take notes immediately when I've started to read the book so the first 
 
 * page 268 - Debouncing - useful for "live search" AJAX implementation and mouse tracking (heatmapping)
 
+### 15 Project: A Platform Game
+`coming ...`
