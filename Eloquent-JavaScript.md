@@ -8,7 +8,7 @@ What I like about it the most is that it goes 'behind the curtain' and reveals h
 
 ## Notes: ##
 
-I didn't take notes immediately when I've started to read the book so the first 13 chapters are missing but I'll surely re-read this book and add notes for those chapters.
+I didn't take notes immediately when I've started to read the book so the first 13 chapters are missing but I'll surely re-read this book and add notes for those chapters too.
 
 ### Chapter 14 - Handling Events ###
 
