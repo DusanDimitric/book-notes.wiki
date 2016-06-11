@@ -24,3 +24,6 @@ We also learn that it's **far more expensive** to make changes later in the proj
 For really small projects that no one will ever see (but you) you can choose to do no planning (or very little of it) but still I personally tend to make small 'frameworks' around them so I can scale them more easily if I ever need to.
 
 Preparation for code construction is extremely important and since this is not the topic of the book, the author recommends a couple of dozen books (Page 35) to read if you want to dive more deeply into this part of software making.
+
+### 4 - Key Construction Decisions
+`coming ...`
