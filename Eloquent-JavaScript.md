@@ -1,4 +1,4 @@
-# Eloquent JavaScript #
+# Eloquent JavaScript
 
 ![Eloquent JavaScript Book](http://eloquentjavascript.net/img/cover.png "Eloquent JavaScript")
 
@@ -6,11 +6,11 @@ This is a simply brilliant (and truly eloquent) programming book. Every JS devel
 
 What I like about it the most is that it goes 'behind the curtain' and reveals how JS really works.
 
-## Notes: ##
+## Notes:
 
 I didn't take notes immediately when I've started to read the book so the first 13 chapters are missing but I'll surely re-read this book and add notes for those chapters too.
 
-### Chapter 14 - Handling Events ###
+### Chapter 14 - Handling Events
 
 * page 253 - A DOM node has only one `onclick` attribute, so you can register only one handler per node that way. The `addEventListener` method allows you to add any number of handlers, so you can't accidentaly replace a handler that has already been registered.
 
