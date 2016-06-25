@@ -36,4 +36,4 @@ The author goes through the most popular languages (at the time, 2004) and discu
 Defining coding conventions (style guide, testing, code reviews...) is very important. Naming, formatting, commenting etc. should all be standardized for a project, so that the code base doesn't end up looking like a giant mess.
 
 ### 5 - Design in Construction
-`
+`coming...`
