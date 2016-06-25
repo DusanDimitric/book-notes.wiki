@@ -26,4 +26,14 @@ For really small projects that no one will ever see (but you) you can choose to 
 Preparation for code construction is extremely important and since this is not the topic of the book, the author recommends a couple of dozen books (Page 35) to read if you want to dive more deeply into this part of software making.
 
 ### 4 - Key Construction Decisions
-`coming ...`
+
+All the prep work is done at this point and we move on to construction.
+
+Using programming languages that the programmers don't know and aren't comfortable with cause a major fall in productivity and quality of code.
+
+The author goes through the most popular languages (at the time, 2004) and discusses each one and it's best use cases. Generally - use low-level languages for performance and use higher-level languages for expressiveness and productivity.
+
+Defining coding conventions (style guide, testing, code reviews...) is very important. Naming, formatting, commenting etc. should all be standardized for a project, so that the code base doesn't end up looking like a giant mess.
+
+### 5 - Design in Construction
+`
