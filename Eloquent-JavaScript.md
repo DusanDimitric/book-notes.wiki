@@ -27,4 +27,20 @@ I didn't take notes immediately when I've started to read the book so the first 
 * page 268 - Debouncing - useful for "live search" AJAX implementation and mouse tracking (heatmapping)
 
 ### 15 Project: A Platform Game
-`coming ...`
+
+Not a lot of super useful stuff here, it's better to refer to a book specifically written about game programming if you're interested in the topic.
+
+### Chapter 16 - Drawing on Canvas
+
+An overview of the canvas API. Not particularly interesting but there are a neat couple of small examples like: pie chart, fractal tree etc.
+
+### Chapter 17 - HTTP
+
+This chapter starts off with a short overview of the HTTP protocol and leads to HTTP and JavaScript.
+
+* page 328 - XMLHttpRequest - it's history, usage (synchronous, asynchronous), security issues, abstracting it etc. From here we're slowly moving into "Node-like" async patterns.
+* page 335 - Promises
+* page 336 - Example of fetching multiple JSON files using promises
+* page 338 - REST and HTTPS introductions.
+
+The last exercise in this chapter shows a (bit involved, 'homemade') solution to callback hell problem with promises.
