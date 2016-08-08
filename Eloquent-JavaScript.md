@@ -45,7 +45,7 @@ This chapter starts off with a short overview of the HTTP protocol and leads to 
 
 The last exercise in this chapter shows a (bit involved, 'homemade') solution to callback hell problem with promises.
 
-### Chapter 17 - Forms and Form Fields
+### Chapter 18 - Forms and Form Fields
 
 * page 349 - Radio button event listeners pattern
 * page 349 - Select Fields
