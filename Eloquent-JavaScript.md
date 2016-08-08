@@ -44,3 +44,13 @@ This chapter starts off with a short overview of the HTTP protocol and leads to 
 * page 338 - REST and HTTPS introductions.
 
 The last exercise in this chapter shows a (bit involved, 'homemade') solution to callback hell problem with promises.
+
+### Chapter 17 - Forms and Form Fields
+
+* page 349 - Radio button event listeners pattern
+* page 349 - Select Fields
+* page 351 - File Input Fields
+* page 353 - Local Storage | Session Storage
+
+* page 357 - Autocompletion
+
