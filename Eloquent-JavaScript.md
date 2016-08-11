@@ -54,3 +54,6 @@ The last exercise in this chapter shows a (bit involved, 'homemade') solution to
 
 * page 357 - Autocompletion
 
+### 19 Project - A Paint Program
+
+* page 374 - Fill tool.. working with image pixel data.. interesting...
