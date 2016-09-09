@@ -11,7 +11,7 @@ This is not a beginner book so if you're just learning JavaScript look somewhere
 ## Chapter 2 - Grammar
 
 * pg. 11/12 - JavaScript's falsy/truthy values
-* pg. 13 - ensuring wether the property is on the object itself, not on its prototype with obj.hasOwnProperty(prop)
+* pg. 13 - Making sure that the property is on the object itself, not on its prototype with `obj.hasOwnProperty(prop)`
 * pg. 17 - Short-circuit evaluation with the || operator
 
 ## Chapter 3 - Objects
@@ -22,12 +22,12 @@ This is not a beginner book so if you're just learning JavaScript look somewhere
 
 ## Chapter 4 - Functions
 
-* pg. 30 - .apply() function methods
+* pg. 30 - `.apply()` function methods
 
 ## Chapter 5 - Inheritance
 
 * pg. 50 - It's more convenient to put multiple function parameters into an object.
-* pg. 52 - Functional inheritence pattern. A useful solution for making objects that have private members.
+* pg. 52 - Functional inheritance pattern. A useful solution for making objects that have private members.
 
 ## Chapter 6 - Arrays
 
