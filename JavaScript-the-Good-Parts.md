@@ -3,7 +3,8 @@
 
 ![JavaScript: the Good Parts](http://akamaicovers.oreilly.com/images/9780596517748/lrg.jpg "JavaScript: the Good Parts")
 
-Ok so Doug Crockford is pretty smart. And you've got to love his diagrams. And the fact that he pushed JSON usage to most modern mainstream applications. (not sure about Shakespeare quotes thought :))
+Ok so Doug Crockford is pretty smart. And you've got to love his diagrams. And the fact that he pushed JSON usage to most modern mainstream applications. Not sure about Shakespeare quotes thought :).
+
 This is not a beginner book so if you're just learning JavaScript look somewhere else first and return to this book after at least a couple of months of experience with the language.
 
 
