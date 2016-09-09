@@ -37,9 +37,10 @@ Great chapter on JS regular expressions. Good to review when needed.
 
 ## Chapter 8 - Methods
 
-A great Array, Function, String, RegExp method reference.
+A great Array, Function, Number, Object, RegExp and String method reference.
 
 * pg. 78 - Array Methods
+* pg. 84 - Function Methods
 * pg. 84 - Number Methods
 * pg. 86 - Object Methods
 * pg. 86 - RegExp Methods
@@ -47,5 +48,4 @@ A great Array, Function, String, RegExp method reference.
 
 ## Quotes:
 
-	Generally, the craft of programming is the factoring of a set of requirements into a set of functions and data
-	structures.
+>Generally, the craft of programming is the factoring of a set of requirements into a set of functions and data structures.
