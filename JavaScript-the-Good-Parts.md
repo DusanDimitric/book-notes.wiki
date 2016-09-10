@@ -48,7 +48,7 @@ A great Array, Function, Number, Object, RegExp and String method reference.
 
 ### Chapter 9 - Style
 
-An ok starting point for JS style I guess. The thing that bothers me though is that Crockford uses underscore style in the book sometimes when he should use camel case (i.e. not_in_array instead of notInArray).
+An ok starting point for JS style I guess. The thing that bothers me though is that Crockford uses underscore style in the book sometimes when he should use camel case (e.g. not_in_array instead of notInArray).
 
 ### Chapter 10 - Beautiful Features
 
