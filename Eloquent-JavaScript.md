@@ -57,3 +57,11 @@ The last exercise in this chapter shows a (bit involved, 'homemade') solution to
 ### 19 Project - A Paint Program
 
 * page 374 - Fill tool.. working with image pixel data.. interesting...
+
+### Chapter 20 - Node.js
+
+A solid introduction to Node.js.
+
+### 21 Project - Skill-Sharing Website
+
+This project is maybe a little too convoluted but it's still worth going through.
