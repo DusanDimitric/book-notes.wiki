@@ -15,5 +15,8 @@ Although this book is concerned with PostgreSQL version 8 and its database desig
 * pg. 55 - Creating Users (using the `createuser.exe`)
 * pg. 66 - Creating Databases (using the `createdb.exe`)
 * pg. 67 - Creating Tables
+* pg. 67 - Running SQL scripts with `\i` inside the `psql` prompt
+* pg. 68 - Deleting Tables
+* pg. 69 - Populating Tables
 
 ## 4. Accessing Your Data
