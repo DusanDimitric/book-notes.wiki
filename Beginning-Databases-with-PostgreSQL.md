@@ -35,3 +35,8 @@ This entire chapter is devoted to the **SELECT** statement.
 * pg. 111 - SQL92 JOIN syntax
 
 ## 5. PostgreSQL Command-Line and Graphical Tools
+
+* pg. 118 - `psql` Command-Line Quick Reference
+* pg. 119 - `psql` Internal Commands Quick Reference
+
+## 6. Data Interfacing
