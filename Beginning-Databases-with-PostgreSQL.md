@@ -2,7 +2,7 @@
 
 ![Beginning Databases with PostgreSQL](http://www.apress.com/media/catalog/product/cache/9/image/9df78eab33525d08d6e5fb8d27136e95/A/9/A9781590594780-3d.png "Beginning Databases with PostgreSQL")
 
-Although this book is concerned with PostgreSQL version 8 and its database design is questionable, it's still a pretty good source for learning Postgres.
+Although this book is concerned with PostgreSQL version 8 and its database design is questionable, it's still a pretty good source for learning Postgres and SQL in general.
 
 # Notes:
 
@@ -26,3 +26,12 @@ This entire chapter is devoted to the **SELECT** statement.
 * pg. 74 - Connecting to PostgreSQL using `psql.exe`
 * pg. 75 - Connecting to a remote server.
 * pg. 78 - **Essential `psql` commands list**
+* pg. 87 - Standard comparison operators
+* pg. 94 - PostgreSQL Date/Time formatting (ISO-8601, YYYY-MM-DD hh:mm:ss.ssTZD)
+* pg. 99 - Extracting parts of a date (year, month, day, hour, minute, second)
+* pg. 103 - Relating two tables
+* pg. 105-106 - Aliasing table names
+* pg. 106 - Relating three or more tables.
+* pg. 111 - SQL92 JOIN syntax
+
+## 5. PostgreSQL Command-Line and Graphical Tools
