@@ -40,3 +40,13 @@ This entire chapter is devoted to the **SELECT** statement.
 * pg. 119 - `psql` Internal Commands Quick Reference
 
 ## 6. Data Interfacing
+
+* pg. 153 - INSERTing data
+* pg. 155 - **Caution** Avoid providing values for `serial` data columns when inserting data
+* pg. 155 - Manipulating the `serial` value
+* pg. 160 - Copying data from flat files (CSV or files using other delimiters)
+* pg. 166 - Updating data (the UPDATE statement)
+* pg. 169 - The DELETE statement
+* pg. 170 - TRUNCATE (deletes all the rows from the specified table)
+
+## 7. Advanced Data Selection
