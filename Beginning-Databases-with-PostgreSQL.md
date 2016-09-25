@@ -59,3 +59,8 @@ This entire chapter is devoted to the **SELECT** statement.
 ## 8. Data Definition and Manipulation
 
 *pg. 2
+
+Reading plan:
+Monday - Chapters 8, 9, 10
+Tuesday - Chapters 11, 12
+Wednesday - Appendixes A to F
