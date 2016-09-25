@@ -50,3 +50,12 @@ This entire chapter is devoted to the **SELECT** statement.
 * pg. 170 - TRUNCATE (deletes all the rows from the specified table)
 
 ## 7. Advanced Data Selection
+
+* pg. 174 - Aggregate functions list
+* pg. 176 - GROUP BY clause
+* pg. 178 - HAVING clause
+* pg. 185 - Subqueries
+
+## 8. Data Definition and Manipulation
+
+*pg. 2
