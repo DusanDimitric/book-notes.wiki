@@ -58,8 +58,19 @@ This entire chapter is devoted to the **SELECT** statement.
 
 ## 8. Data Definition and Manipulation
 
-*pg. 2
+* pg. 201 - Data Types in PostgreSQL
+* pg. 217 - CREATE TABLE in more depth
+* pg. 218 - Column constraints
+* pg. 222 - Table constraints
+* pg. 223 - ALTERing the table structure
+* pg. 228 - VIEWs
+* pg. 232 - Foreign Key Constraints
+* pg. 234 - Foreign Key (table-level) constraint syntax
+* pg. 241 - Foreign Key ON UPDATE & ON DELETE options
 
+## 9. Transactions and Locking
+
+-------------------------------------------------------------------------------------------------------
 Reading plan:
 Monday - Chapters 8, 9, 10
 Tuesday - Chapters 11, 12
