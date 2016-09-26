@@ -59,6 +59,7 @@ This entire chapter is devoted to the **SELECT** statement.
 ## 8. Data Definition and Manipulation
 
 * pg. 201 - Data Types in PostgreSQL
+* pg. 215 - Magic Variables (CURRENT_DATE, CURRENT_TIME, CURRENT_TIMESTAMP...)
 * pg. 217 - CREATE TABLE in more depth
 * pg. 218 - Column constraints
 * pg. 222 - Table constraints
@@ -70,8 +71,14 @@ This entire chapter is devoted to the **SELECT** statement.
 
 ## 9. Transactions and Locking
 
+* pg. 24
+
 -------------------------------------------------------------------------------------------------------
+
 Reading plan:
-Monday - Chapters 8, 9, 10
-Tuesday - Chapters 11, 12
-Wednesday - Appendixes A to F
+
+Monday - Chapters 9 (34 pages)
+
+Tuesday - Chapters 10, 11 (90 pages)
+
+Wednesday - Chapter 12 and Appendixes A to F (83 pages)
