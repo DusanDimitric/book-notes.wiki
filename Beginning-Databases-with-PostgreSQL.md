@@ -71,13 +71,24 @@ This entire chapter is devoted to the **SELECT** statement.
 
 ## 9. Transactions and Locking
 
-* pg. 24
+* pg. 246 - ACID Rules
+* pg. 256 - Dirty Reads (PostgreSQL doesn't allow them)
+* pg. 257 - Unrepeatable Reads (permitted by default in PostgreSQL but it can be prohibited)
+* pg. 258 - Phantom Reads (allowed by default in PostgreSQL)
+* pg. 258 - Lost Updates and a simple solution for them
+* pg. 261 - Changing the Isolation Level
 
+### Tips:
+
+> Keep transactions small to avoid excessive locking (and deadlocks) and performance issues.
+> Transactions should not be kept open over extended time periods.
+
+## 10. Functions, Stored Procedures and Triggers
+
+* pg. 2
 -------------------------------------------------------------------------------------------------------
 
 Reading plan:
-
-Monday - Chapters 9 (34 pages)
 
 Tuesday - Chapters 10, 11 (90 pages)
 
