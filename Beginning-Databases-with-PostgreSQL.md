@@ -86,6 +86,7 @@ This entire chapter is devoted to the **SELECT** statement.
 ## 10. Functions, Stored Procedures and Triggers
 
 * pg. 2
+
 -------------------------------------------------------------------------------------------------------
 
 Reading plan:
