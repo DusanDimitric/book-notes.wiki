@@ -85,7 +85,18 @@ This entire chapter is devoted to the **SELECT** statement.
 
 ## 10. Functions, Stored Procedures and Triggers
 
-* pg. 2
+* pg. 271 - PostgreSQL Arithmetic Operators
+* pg. 272 - Comparison Operators
+* pg. 274 - Common Mathematical Functions
+* pg. 279 - Functions = Stored procedures in PostgreSQL
+* pg. 282 - **Stored Procedures** in more depth (dollar quotes are preferred)
+* pg. 285 - PL/pgSQL Reserved Keywords
+* pg. 295 - Stored Procedure example
+* pg. 299 - **Triggers**
+* pg. 303 - Trigger procedure variables
+* pg. 306 - Why use **stored procedures** and **triggers**
+
+## 11. PostgreSQL Administration
 
 -------------------------------------------------------------------------------------------------------
 
