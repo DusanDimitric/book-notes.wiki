@@ -98,10 +98,13 @@ This entire chapter is devoted to the **SELECT** statement.
 
 ## 11. PostgreSQL Administration
 
+* pg. 314
+* pg. 
+* pg. 
+* pg. 
+* pg. 
 -------------------------------------------------------------------------------------------------------
 
 Reading plan:
-
-Tuesday - Chapters 10, 11 (90 pages)
 
 Wednesday - Chapter 12 and Appendixes A to F (83 pages)
