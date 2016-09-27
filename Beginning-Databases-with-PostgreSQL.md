@@ -98,11 +98,17 @@ This entire chapter is devoted to the **SELECT** statement.
 
 ## 11. PostgreSQL Administration
 
-* pg. 314
-* pg. 
-* pg. 
-* pg. 
-* pg. 
+* pg. 314 - `postgresql.conf` options
+* pg. 322 - CREATE USER Syntax
+* pg. 329 - CREATE DATABASE Syntax
+* pg. 331 - Schemas
+* pg. 337 - Privilege Management
+* pg. 338 - Database Backup and Recovery
+* pg. 347 - Database Performance
+* pg. 348 - VACUUM
+* pg. 350 - EXPLAIN
+* pg. 354 - `psql`'s `\timing` option
+
 -------------------------------------------------------------------------------------------------------
 
 Reading plan:
