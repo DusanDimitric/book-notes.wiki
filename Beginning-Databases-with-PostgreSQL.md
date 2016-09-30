@@ -116,11 +116,13 @@ This entire chapter is devoted to the **SELECT** statement.
 
 ------------------------------------------------------------------------------------
 I've skipped the following chapters since they deal with specific implementations:
-### 13. 
-### 13. 
-### 13. 
-### 13. 
+### 13. Accessing PostgreSQL from C Using libpq
+### 14. Accessing PostgreSQL from C Using Embedded SQL
+### 15. Accessing PostgreSQL from PHP
+### 16. Accessing PostgreSQL from Perl
+### 17. Accessing PostgreSQL from Java
+### 18. Accessing PostgreSQL from C#
 If the need arises to use PostgreSQL along with any of these languages, these chapters can serve as a reference.
 ------------------------------------------------------------------------------------
-568
+
 ## Appendix A
