@@ -109,8 +109,18 @@ This entire chapter is devoted to the **SELECT** statement.
 * pg. 350 - EXPLAIN
 * pg. 354 - `psql`'s `\timing` option
 
--------------------------------------------------------------------------------------------------------
+## 12. Database Design
 
-Reading plan:
+* pg. 376 - Currency data-type choices (TLDR; use numeric(P, S))
+* pg. 380 - Common Patterns
 
-Wednesday - Chapter 12 and Appendixes A to F (83 pages)
+------------------------------------------------------------------------------------
+I've skipped the following chapters since they deal with specific implementations:
+### 13. 
+### 13. 
+### 13. 
+### 13. 
+If the need arises to use PostgreSQL along with any of these languages, these chapters can serve as a reference.
+------------------------------------------------------------------------------------
+568
+## Appendix A
