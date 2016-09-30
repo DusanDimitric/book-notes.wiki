@@ -122,7 +122,28 @@ I've skipped the following chapters since they deal with specific implementation
 ### 16. Accessing PostgreSQL from Perl
 ### 17. Accessing PostgreSQL from Java
 ### 18. Accessing PostgreSQL from C#
+
 If the need arises to use PostgreSQL along with any of these languages, these chapters can serve as a reference.
+
 ------------------------------------------------------------------------------------
 
-## Appendix A
+## Appendix A - PostgreSQL Database Limits
+
+## Appendix B - PostgreSQL Data Types
+
+* pg. 547 - `money' data type is deprecated, use numeric(9, 2) instead.
+
+## Appendix C - PostgreSQL SQL Syntax Reference
+
+* pg. 570 - SELECT Syntax
+
+## Appendix D - `psql` Reference
+
+The `psql` options to remember are `-U` for username and `-d` for database to which to connect to.
+Commonly used internal commands are: `\c, \cd, \i, \copy, \d{t|i|s|v|S}, \dl, \lo-import, \l, \o and \r`
+
+## Appendix E - Database Schema and Tables
+
+## Appendix F - Large Objects Support in PostgreSQL
+
+If we want to store images, PDFs etc. directly in the database, the best way is to store them as BLOBs.
