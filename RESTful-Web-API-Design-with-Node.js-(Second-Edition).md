@@ -36,6 +36,6 @@ This is the API security chapter.
 * pg. 114 - Basic Authentication overview and example using the `basic-auth` module.
 * pg. 118 - `passport` module's basic authentication strategy.
 * pg. 123 - Authorization overview.
-* pg. 127 - Difference between the `403 Forbidden` and `405 Not Allowed` HTTP status codes.
+* pg. 127 - Difference between the `403 Forbidden` and `405 Not Allowed` HTTP status codes. Use `403` when the user is not authorized and `405` when a particular HTTP method is not allowed to be used.
 * pg. 127 - `response.closed` property.
 * pg. 128 - TLS (Transport Level Security)
