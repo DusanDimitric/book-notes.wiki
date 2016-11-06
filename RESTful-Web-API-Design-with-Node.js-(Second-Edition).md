@@ -4,7 +4,7 @@
 
 This book is supposed to teach you about building RESTful web services with Node.js. I have a couple of problems with it:
 
-The author is clearly coming from the JAVA/SOAP ecosystem and uses suspicious technologies such as XML and Eclipse IDE (in 2016!!). Besides that, the author's writing style is not commendable at all.
+The author is clearly coming from the JAVA/SOAP ecosystem and uses suspicious technologies such as XML and Eclipse IDE (in 2016!!). The book also tries to teach you Node and NoSQL when that's probably not what the reader wants to learn from this book. Besides that, the author's writing style is not commendable at all.
 
 # Notes:
 
@@ -16,3 +16,10 @@ The chapter starts with: "In this chapter, you will gain your first real experie
 
 ## 3. Building a Typical Web API
 
+So this is the most important chapter in this book, right?
+* pg. 40 - The table is erratic in several places.
+The express-generator is needlessly explained. Synchronous methods are being used, underscore naming conventions mixed with camel-case etc. etc. Horrible.
+* pg. 56 - Cross-origin resource sharing overview
+
+## 4. Using NoSQL Databases
+Totally unnecessary. LevelDB?
